@@ -1,2 +1,3 @@
-# 01a03737-6142-7f3d-a870-8d844e628cdd
-Act as an expert Full-Stack Software Architect, Senior Flutter Developer, and Node.js/Backend Specialist. I want you to design and generate a complete, production-ready, highly secure, and scalable...
+# flutter_template
+
+A new Flutter project.
